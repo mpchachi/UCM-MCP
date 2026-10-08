@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!-- Sustituye RUTA_A_UV y RUTA_AL_REPO y cópialo a ~/Library/LaunchAgents/ -->
+<plist version="1.0">
+<dict>
+  <key>Label</key><string>es.ucm.campus-digest</string>
+  <key>ProgramArguments</key>
+  <array>
+    <string>RUTA_A_UV</string>
+    <string>run</string>
+    <string>--directory</string>
+    <string>RUTA_AL_REPO</string>
+    <string>daily_digest.py</string>
+  </array>
+  <key>StartCalendarInterval</key>
+  <dict><key>Hour</key><integer>7</integer><key>Minute</key><integer>30</integer></dict>
+  <key>StandardOutPath</key><string>RUTA_AL_REPO/data/digest.log</string>
+  <key>StandardErrorPath</key><string>RUTA_AL_REPO/data/digest.log</string>
+</dict>
+</plist>

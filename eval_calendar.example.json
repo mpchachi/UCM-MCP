@@ -1,0 +1,7 @@
+{
+  "_comment": "Pruebas que no están como tareas en Moodle (exámenes, tests...). Copia a data/eval_calendar.json y edítalo.",
+  "events": [
+    {"date": "2026-11-10", "course": "Asignatura de ejemplo", "what": "Examen parcial"},
+    {"date": "2026-11-20", "end": "2026-11-22", "course": "Otra asignatura", "what": "Test online (48 h)"}
+  ]
+}

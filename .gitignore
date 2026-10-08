@@ -1,0 +1,20 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Secrets and cache
+.env
+.cache/
+
+# Personal data and digest state
+data/
+
+# OS / editor
+.DS_Store
